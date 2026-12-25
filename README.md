@@ -26,5 +26,5 @@ Managing project dependencies.
 Deploying Python applications on Hugging Face Spaces.
 Converting a local Python project into an accessible web application.
 This project was a great hands-on learning experience that helped me understand the complete journey from Python development to web application deployment.
-🔗 Live Demo: https://lnkd.in/gpMFSxxe
+🔗 Live Demo: https://huggingface.co/spaces/Arunkumar012/Simple_LLM
 #Python #LLM #ArtificialIntelligence #Gradio #HuggingFace #AIProjects #WebDevelopment #Deployment #LearningByBuilding #GenerativeAI
